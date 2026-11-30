@@ -127,7 +127,7 @@
   "components": {
     "rail": {
       "width": 76,
-      "style": "compact",
+      "style": "icons",
       "showLogo": true,
       "divider": true
     },
