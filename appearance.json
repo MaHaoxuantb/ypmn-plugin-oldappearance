@@ -307,6 +307,7 @@
                         "width": 30,
                         "height": 30,
                         "radius": 8,
+                        "hoverBackground": "@hover",
                         "onTap": "nowPlaying.open",
                         "child": {
                           "type": "align",
@@ -360,6 +361,7 @@
                 "height": 44,
                 "radius": 12,
                 "background": "@surface",
+                "hoverBackground": "@hover",
                 "onTap": "nowPlaying.close",
                 "child": {
                   "type": "align",
