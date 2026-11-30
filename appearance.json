@@ -199,7 +199,6 @@
                         "type": "box",
                         "maxWidth": 240,
                         "visible": "window.width >= 1000",
-                        "onTap": "nowPlaying.open",
                         "child": {
                           "type": "column",
                           "gap": 2,
@@ -226,7 +225,6 @@
                         "type": "box",
                         "maxWidth": 150,
                         "visible": "window.width < 1000",
-                        "onTap": "nowPlaying.open",
                         "child": {
                           "type": "column",
                           "gap": 2,
@@ -344,14 +342,14 @@
         "children": [
           {
             "type": "row",
-            "height": 64,
-            "padding": [12, 24, 0, 24],
+            "height": 68,
+            "padding": [24, 24, 0, 24],
             "crossAlign": "center",
             "children": [
               {
                 "type": "box",
                 "flex": 1,
-                "height": 52,
+                "height": 44,
                 "child": {
                   "type": "window.dragArea"
                 }
