@@ -344,8 +344,8 @@
         "children": [
           {
             "type": "row",
-            "height": 52,
-            "padding": [0, 20],
+            "height": 64,
+            "padding": [12, 24, 0, 24],
             "crossAlign": "center",
             "children": [
               {
@@ -358,9 +358,10 @@
               },
               {
                 "type": "box",
-                "width": 36,
-                "height": 36,
-                "radius": 10,
+                "width": 44,
+                "height": 44,
+                "radius": 12,
+                "background": "@surface",
                 "onTap": "nowPlaying.close",
                 "child": {
                   "type": "align",
@@ -368,208 +369,360 @@
                   "child": {
                     "type": "icon",
                     "name": "chevron-down",
-                    "size": 22,
-                    "color": "@muted"
+                    "size": 26,
+                    "color": "@ink"
                   }
                 }
               }
             ]
           },
           {
-            "type": "row",
+            "type": "align",
             "flex": 1,
-            "padding": [0, 48, 28, 48],
             "align": "center",
-            "crossAlign": "stretch",
-            "gap": 48,
-            "children": [
-              {
-                "type": "align",
-                "width": 360,
-                "align": "center",
-                "child": {
+            "child": {
+              "type": "row",
+              "maxWidth": 1120,
+              "padding": [0, 48, 32, 48],
+              "align": "center",
+              "crossAlign": "stretch",
+              "gap": 64,
+              "children": [
+                {
+                  "type": "align",
+                  "flex": 5,
+                  "align": "center",
+                  "visible": "window.width >= 960",
+                  "child": {
+                    "type": "column",
+                    "width": 380,
+                    "crossAlign": "stretch",
+                    "children": [
+                      {
+                        "type": "align",
+                        "align": "center",
+                        "visible": "window.height >= 660",
+                        "child": {
+                          "type": "track.cover",
+                          "size": 380,
+                          "radius": 14
+                        }
+                      },
+                      {
+                        "type": "align",
+                        "align": "center",
+                        "visible": "window.height < 660",
+                        "child": {
+                          "type": "track.cover",
+                          "size": 260,
+                          "radius": 12
+                        }
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 22
+                      },
+                      {
+                        "type": "row",
+                        "gap": 8,
+                        "crossAlign": "center",
+                        "children": [
+                          {
+                            "type": "column",
+                            "flex": 1,
+                            "gap": 3,
+                            "crossAlign": "start",
+                            "children": [
+                              {
+                                "type": "track.title",
+                                "fontSize": 19,
+                                "fontWeight": 700,
+                                "color": "@ink",
+                                "maxLines": 1
+                              },
+                              {
+                                "type": "track.artists",
+                                "fontSize": 13,
+                                "fontWeight": 500,
+                                "color": "@muted",
+                                "maxLines": 1
+                              }
+                            ]
+                          },
+                          {
+                            "type": "control.volume",
+                            "width": 98,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.like",
+                            "size": 30
+                          },
+                          {
+                            "type": "control.queue",
+                            "size": 30,
+                            "color": "@ink"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 14
+                      },
+                      {
+                        "type": "row",
+                        "gap": 10,
+                        "crossAlign": "center",
+                        "children": [
+                          {
+                            "type": "time.elapsed",
+                            "fontSize": 12,
+                            "fontWeight": 500,
+                            "color": "@muted"
+                          },
+                          {
+                            "type": "box",
+                            "flex": 1,
+                            "child": {
+                              "type": "control.scrubber",
+                              "color": "@ink"
+                            }
+                          },
+                          {
+                            "type": "time.total",
+                            "fontSize": 12,
+                            "fontWeight": 500,
+                            "color": "@muted"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 14
+                      },
+                      {
+                        "type": "row",
+                        "align": "center",
+                        "crossAlign": "center",
+                        "gap": 14,
+                        "children": [
+                          {
+                            "type": "control.repeat",
+                            "size": 30
+                          },
+                          {
+                            "type": "control.prev",
+                            "size": 34,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.playPause",
+                            "size": 46,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.next",
+                            "size": 34,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.shuffle",
+                            "size": 30
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "align",
+                  "width": 340,
+                  "align": "center",
+                  "visible": "window.width < 960",
+                  "child": {
+                    "type": "column",
+                    "width": 340,
+                    "crossAlign": "stretch",
+                    "children": [
+                      {
+                        "type": "align",
+                        "align": "center",
+                        "visible": "window.height >= 640",
+                        "child": {
+                          "type": "track.cover",
+                          "size": 340,
+                          "radius": 14
+                        }
+                      },
+                      {
+                        "type": "align",
+                        "align": "center",
+                        "visible": "window.height < 640",
+                        "child": {
+                          "type": "track.cover",
+                          "size": 240,
+                          "radius": 12
+                        }
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 20
+                      },
+                      {
+                        "type": "row",
+                        "gap": 8,
+                        "crossAlign": "center",
+                        "children": [
+                          {
+                            "type": "column",
+                            "flex": 1,
+                            "gap": 3,
+                            "crossAlign": "start",
+                            "children": [
+                              {
+                                "type": "track.title",
+                                "fontSize": 18,
+                                "fontWeight": 700,
+                                "color": "@ink",
+                                "maxLines": 1
+                              },
+                              {
+                                "type": "track.artists",
+                                "fontSize": 13,
+                                "fontWeight": 500,
+                                "color": "@muted",
+                                "maxLines": 1
+                              }
+                            ]
+                          },
+                          {
+                            "type": "control.volume",
+                            "width": 86,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.like",
+                            "size": 30
+                          },
+                          {
+                            "type": "control.queue",
+                            "size": 30,
+                            "color": "@ink"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 12
+                      },
+                      {
+                        "type": "row",
+                        "gap": 10,
+                        "crossAlign": "center",
+                        "children": [
+                          {
+                            "type": "time.elapsed",
+                            "fontSize": 12,
+                            "fontWeight": 500,
+                            "color": "@muted"
+                          },
+                          {
+                            "type": "box",
+                            "flex": 1,
+                            "child": {
+                              "type": "control.scrubber",
+                              "color": "@ink"
+                            }
+                          },
+                          {
+                            "type": "time.total",
+                            "fontSize": 12,
+                            "fontWeight": 500,
+                            "color": "@muted"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "spacer",
+                        "height": 12
+                      },
+                      {
+                        "type": "row",
+                        "align": "center",
+                        "crossAlign": "center",
+                        "gap": 14,
+                        "children": [
+                          {
+                            "type": "control.repeat",
+                            "size": 30
+                          },
+                          {
+                            "type": "control.prev",
+                            "size": 34,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.playPause",
+                            "size": 46,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.next",
+                            "size": 34,
+                            "color": "@ink"
+                          },
+                          {
+                            "type": "control.shuffle",
+                            "size": 30
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
                   "type": "column",
-                  "width": 360,
+                  "flex": 6,
+                  "visible": "window.width >= 860",
+                  "padding": [8, 12, 8, 8],
                   "crossAlign": "stretch",
                   "children": [
                     {
-                      "type": "align",
-                      "align": "center",
-                      "visible": "window.height >= 660",
+                      "type": "box",
+                      "flex": 1,
+                      "visible": "nowPlaying.tab != 'queue' && nowPlaying.tab != 'comments' && nowPlaying.tab != 'similar'",
                       "child": {
-                        "type": "track.cover",
-                        "size": 360,
-                        "radius": 14
+                        "type": "slot.lyrics"
                       }
                     },
                     {
-                      "type": "align",
-                      "align": "center",
-                      "visible": "window.height < 660",
+                      "type": "box",
+                      "flex": 1,
+                      "visible": "nowPlaying.tab == 'queue'",
                       "child": {
-                        "type": "track.cover",
-                        "size": 260,
-                        "radius": 12
+                        "type": "slot.queue"
                       }
                     },
                     {
-                      "type": "spacer",
-                      "height": 22
+                      "type": "box",
+                      "flex": 1,
+                      "visible": "nowPlaying.tab == 'comments'",
+                      "child": {
+                        "type": "slot.comments"
+                      }
                     },
                     {
-                      "type": "row",
-                      "gap": 8,
-                      "crossAlign": "center",
-                      "children": [
-                        {
-                          "type": "column",
-                          "flex": 1,
-                          "gap": 3,
-                          "crossAlign": "start",
-                          "children": [
-                            {
-                              "type": "track.title",
-                              "fontSize": 19,
-                              "fontWeight": 700,
-                              "color": "@ink",
-                              "maxLines": 1
-                            },
-                            {
-                              "type": "track.artists",
-                              "fontSize": 13,
-                              "fontWeight": 500,
-                              "color": "@muted",
-                              "maxLines": 1
-                            }
-                          ]
-                        },
-                        {
-                          "type": "control.volume",
-                          "width": 92,
-                          "color": "@ink"
-                        },
-                        {
-                          "type": "control.like",
-                          "size": 30
-                        },
-                        {
-                          "type": "control.queue",
-                          "size": 30,
-                          "color": "@ink"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "spacer",
-                      "height": 14
-                    },
-                    {
-                      "type": "row",
-                      "gap": 10,
-                      "crossAlign": "center",
-                      "children": [
-                        {
-                          "type": "time.elapsed",
-                          "fontSize": 12,
-                          "fontWeight": 500,
-                          "color": "@muted"
-                        },
-                        {
-                          "type": "box",
-                          "flex": 1,
-                          "child": {
-                            "type": "control.scrubber",
-                            "color": "@ink"
-                          }
-                        },
-                        {
-                          "type": "time.total",
-                          "fontSize": 12,
-                          "fontWeight": 500,
-                          "color": "@muted"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "spacer",
-                      "height": 14
-                    },
-                    {
-                      "type": "row",
-                      "align": "center",
-                      "crossAlign": "center",
-                      "gap": 14,
-                      "children": [
-                        {
-                          "type": "control.repeat",
-                          "size": 30
-                        },
-                        {
-                          "type": "control.prev",
-                          "size": 34,
-                          "color": "@ink"
-                        },
-                        {
-                          "type": "control.playPause",
-                          "size": 46,
-                          "color": "@ink"
-                        },
-                        {
-                          "type": "control.next",
-                          "size": 34,
-                          "color": "@ink"
-                        },
-                        {
-                          "type": "control.shuffle",
-                          "size": 30
-                        }
-                      ]
+                      "type": "box",
+                      "flex": 1,
+                      "visible": "nowPlaying.tab == 'similar'",
+                      "child": {
+                        "type": "slot.similar"
+                      }
                     }
                   ]
                 }
-              },
-              {
-                "type": "column",
-                "flex": 1,
-                "visible": "window.width >= 860",
-                "padding": [8, 12, 8, 8],
-                "crossAlign": "stretch",
-                "children": [
-                  {
-                    "type": "box",
-                    "flex": 1,
-                    "visible": "nowPlaying.tab != 'queue' && nowPlaying.tab != 'comments' && nowPlaying.tab != 'similar'",
-                    "child": {
-                      "type": "slot.lyrics"
-                    }
-                  },
-                  {
-                    "type": "box",
-                    "flex": 1,
-                    "visible": "nowPlaying.tab == 'queue'",
-                    "child": {
-                      "type": "slot.queue"
-                    }
-                  },
-                  {
-                    "type": "box",
-                    "flex": 1,
-                    "visible": "nowPlaying.tab == 'comments'",
-                    "child": {
-                      "type": "slot.comments"
-                    }
-                  },
-                  {
-                    "type": "box",
-                    "flex": 1,
-                    "visible": "nowPlaying.tab == 'similar'",
-                    "child": {
-                      "type": "slot.similar"
-                    }
-                  }
-                ]
-              }
-            ]
+              ]
+            }
           }
         ]
       }
