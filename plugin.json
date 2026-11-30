@@ -1,0 +1,10 @@
+{
+  "id": "thomasb.classic-ypm",
+  "kind": "appearance",
+  "name": "Classic YesPlayMusic",
+  "version": "1.0.0",
+  "minAppVersion": "3.0.0",
+  "description": "Recovers the classic YesPlayMusic aesthetic with soft neutral-gray light and dark themes, bundled Barlow typography, crisp icons, and the signature frosted docked player bar, built on YesPlayMusic 3.0's fluid sidebar.",
+  "author": "ThomasB",
+  "appearance": "appearance.json"
+}
