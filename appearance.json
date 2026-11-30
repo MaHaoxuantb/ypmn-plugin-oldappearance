@@ -683,6 +683,7 @@
                 {
                   "type": "column",
                   "flex": 6,
+                  "animate": true,
                   "visible": "window.width >= 860 && (player.hasLyrics || nowPlaying.tab == 'queue' || nowPlaying.tab == 'comments' || nowPlaying.tab == 'similar')",
                   "padding": [8, 12, 8, 8],
                   "crossAlign": "stretch",
